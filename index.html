@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Relayo – Die App für Agenturen und ihre Teams</title>
+<meta name="claude:search" content="Landingpage für Relayo, eine App, mit der Agenturen Jobs, Einsätze, Zeiten und Mitarbeitende an einem Ort verwalten. Besucher sehen ein Handy-Mockup der App, die Funktionen, den Ablauf für Agenturen, den Datenschutz und können eine Demo anfragen. Schwarz-weißes, ruhiges Design wie eine Produktseite eines Start-ups.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://relayo-team.de/">
+<meta name="description" content="Relayo verbindet Agenturen mit ihren Leuten: Jobs, Kalender, Arbeitszeiten und Jahreskonto in einer App. Jetzt Demo anfragen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: ruhig, klar, selbstbewusst – wie eine gut gemachte Produktseite
+   IDEA: die Seite verhält sich wie die App selbst – Karten, Pillen, Tab-Leiste
+   PICTURE: großes Handy mit dem Jobs-Screen, daneben schwebende Karten (Einsatz, Zeit, Kalender)
+   COLOUR and TYPE: Weiß, Tinte #111, Grau #f1f1f1, ein Akzent Koralle #ff5a36; Jost für Titel, Inter für Text
+   LAYOUT: Nav, Hero zweispaltig, Funktionsraster, schwarzes Band "So startet ihr", Datenschutz, Kontakt, Footer */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e0e0f);--ink:light-dark(#111111,#f2f2f2);--mute:light-dark(#5f6166,#a3a5aa);--soft:light-dark(#f1f1f1,#1c1c1e);--line:light-dark(#e4e4e4,#2a2a2d);--card:light-dark(#ffffff,#151517);--acc:#ff5a36;--inv:light-dark(#111111,#f2f2f2);--invt:light-dark(#ffffff,#111111)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Jost,Futura,"Century Gothic",Inter,sans-serif;font-weight:500;line-height:1.05;margin:0;text-wrap:balance;letter-spacing:-.01em}
+p{margin:0}a{color:inherit}
+.band{padding:clamp(48px,7vw,104px) max(5vw,16px)}.wrap{max-width:1180px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;background:var(--inv);color:var(--invt);font-weight:600;text-decoration:none;border:0;font-size:16px;cursor:pointer}
+.btn.ghost{background:var(--soft);color:var(--ink)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:24px;min-height:68px;padding:0 max(5vw,16px);max-width:none}
+.logo{display:flex;align-items:center;gap:10px;font-family:Jost,sans-serif;font-size:24px;font-weight:500;text-decoration:none}
+.logo i{width:30px;height:30px;border-radius:9px;background:var(--inv);display:grid;place-items:center}
+.links{display:flex;gap:22px;margin-left:auto;flex-wrap:wrap}
+.links a{text-decoration:none;color:var(--mute);font-weight:500;font-size:15px}.links a:hover{color:var(--ink)}
+.nav .btn{min-height:42px;padding:0 18px;font-size:15px}
+@media(max-width:760px){.links{display:none}.nav .btn{margin-left:auto}}
+</style>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Relayo Startseite"><i><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="var(--invt)" stroke-width="2.2" stroke-linecap="round"><path d="M3 12V4h5a3 3 0 0 1 0 6H6l5 2"/></svg></i>Relayo</a>
+  <nav class="links" aria-label="Hauptnavigation"><a href="#funktionen">Funktionen</a><a href="#ablauf">So startet ihr</a><a href="#datenschutz">Datenschutz</a><a href="#kontakt">Kontakt</a></nav>
+  <a class="btn" href="#kontakt">Demo anfragen</a>
+</div></header>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.tag{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;background:var(--soft);font-size:14px;font-weight:500;margin-bottom:24px}
+.tag b{width:8px;height:8px;border-radius:50%;background:var(--acc)}
+.hero h1{font-size:clamp(40px,5.4vw,64px);margin-bottom:22px}
+.hero .lead{font-size:clamp(17px,1.6vw,19px);color:var(--mute);max-width:520px;margin-bottom:32px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.who{margin-top:30px;font-size:14px;color:var(--mute)}
+.stage{position:relative;min-height:560px;display:grid;place-items:center}
+.stage::before{content:"";position:absolute;inset:6% 4%;border-radius:40px;background:var(--soft)}
+.phone{position:relative;width:min(290px,72vw);aspect-ratio:9/19;border-radius:44px;background:#111;padding:10px;box-shadow:0 40px 80px -30px rgba(0,0,0,.45)}
+.screen{height:100%;border-radius:35px;background:#fff;color:#111;overflow:hidden;display:flex;flex-direction:column;font-size:12px}
+.sb{display:flex;justify-content:space-between;padding:14px 22px 0;font-weight:600;font-size:12px}
+.sc{flex:1;padding:18px 16px 0;overflow:hidden}
+.sc h4{font-family:Jost,sans-serif;font-weight:500;font-size:30px;margin:0 0 14px}
+.job{border:1px solid #e6e6e6;border-radius:18px;padding:12px 14px;margin-bottom:9px}
+.job .t{font-weight:600;font-size:13px}.job .m{color:#6b6b6b;font-size:11.5px;margin-top:2px}
+.job .r{display:flex;justify-content:space-between;align-items:center;margin-top:9px}
+.pill{border-radius:999px;padding:4px 10px;font-size:11px;font-weight:600;background:#f1f1f1}
+.pill.k{background:#111;color:#fff}.pill.o{background:#ffe7e1;color:#c33a17}
+.tabs{display:flex;justify-content:space-around;margin:8px 10px 12px;padding:8px 4px;border:1px solid #e6e6e6;border-radius:26px;font-size:9.5px;font-weight:600}
+.tabs span{display:flex;flex-direction:column;align-items:center;gap:3px;padding:4px 8px;border-radius:16px}
+.tabs span.on{background:#efefef}
+.float{position:absolute;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:20px;padding:14px 16px;box-shadow:0 18px 40px -18px rgba(0,0,0,.25);font-size:14px;animation:bob 6s ease-in-out infinite}
+.float small{display:block;color:var(--mute);font-size:12.5px}
+.float strong{font-size:20px;font-family:Jost,sans-serif;font-weight:500}
+.f1{left:0;top:16%}.f2{right:0;top:44%;animation-delay:-2s}.f3{left:6%;bottom:8%;animation-delay:-4s}
+@keyframes bob{50%{transform:translateY(-8px)}}
+.note{font-size:12.5px;color:var(--mute);text-align:center;margin-top:10px}
+@media(max-width:880px){.hero{grid-template-columns:minmax(0,1fr)}.stage{min-height:520px}}
+@media(max-width:480px){.float{display:none}.stage::before{inset:0}}
+</style>
+<main id="top">
+<section class="band"><div class="wrap hero">
+  <div>
+    <span class="tag"><b></b>Jetzt in der Pilotphase</span>
+    <h1>Eure Jobs, eure Leute, eine App.</h1>
+    <p class="lead">Relayo verbindet Agenturen mit ihren Mitarbeitenden. Einsätze ausschreiben, Schichten im Kalender planen, Arbeitszeiten erfassen – ohne WhatsApp-Gruppen, Excel-Listen und Zettelwirtschaft.</p>
+    <div class="cta"><a class="btn" href="#kontakt">Demo anfragen</a><a class="btn ghost" href="#funktionen">Funktionen ansehen</a></div>
+    <p class="who">Für Event-, Promotion- und Personalagenturen mit Minijobbern, Werkstudierenden und Freelancern.</p>
+  </div>
+  <div>
+    <div class="stage" aria-label="Vorschau der Relayo-App">
+      <div class="phone"><div class="screen">
+        <div class="sb"><span>08:42</span><span>●●● ◔</span></div>
+        <div class="sc">
+          <h4>Jobs</h4>
+          <div class="job"><div class="t">Messe-Hostess · Halle 4</div><div class="m">Sa, 19. Dez · 09:00–17:00 · Messe Berlin</div><div class="r"><span class="pill k">Zugesagt</span><span class="pill">8 Std.</span></div></div>
+          <div class="job"><div class="t">Sampling Getränkemarke</div><div class="m">Mo, 21. Dez · 12:00–18:00 · Alexa</div><div class="r"><span class="pill o">2 Plätze frei</span><span class="pill">6 Std.</span></div></div>
+          <div class="job"><div class="t">Silvester-Gala · Service</div><div class="m">Do, 31. Dez · 18:00–02:00 · Mitte</div><div class="r"><span class="pill">Bewerben</span><span class="pill">8 Std.</span></div></div>
+        </div>
+        <div class="tabs"><span>⌂<br>Start</span><span class="on">▣<br>Jobs</span><span>▦<br>Kalender</span><span>◔<br>Neues</span><span>◉<br>Konto</span></div>
+      </div></div>
+      <div class="float f1"><small>Neuer Einsatz</small><strong>+3 Jobs</strong></div>
+      <div class="float f2"><small>Meine Zeiten · Dezember</small><strong>22,0 Std.</strong></div>
+      <div class="float f3"><small>Beitritt per Code</small><strong>AGT-4821</strong></div>
+    </div>
+    <p class="note">Beispieldaten zur Veranschaulichung</p>
+  </div>
+</div></section>
+
+<style>
+.head{max-width:640px;margin-bottom:44px}
+.head h2{font-size:clamp(32px,4vw,46px);margin-bottom:14px}
+.head p{color:var(--mute);font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{border:1px solid var(--line);border-radius:28px;padding:28px;background:var(--card)}
+.ic{width:48px;height:48px;border-radius:16px;background:var(--soft);display:grid;place-items:center;margin-bottom:22px}
+.ic svg{width:24px;height:24px;stroke:var(--ink);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:22px;margin-bottom:8px}
+.card p{color:var(--mute);font-size:15.5px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="funktionen" style="padding-top:0"><div class="wrap">
+  <div class="head"><h2>Alles, was ein Einsatz braucht.</h2><p>Eure Mitarbeitenden haben ihre Agentur in der Tasche – und ihr habt endlich den Überblick, wer wann wo arbeitet.</p></div>
+  <div class="grid">
+    <article class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 21V4h9v17M13 9h7v12M7 8h3M7 12h3M7 16h3M16 13h1M16 17h1M2 21h20"/></svg></div><h3>Beitritt per Code oder Link</h3><p>Neue Leute treten eurer Agentur mit einem Code oder Einladungslink bei. Kein Papierkram, kein Formular-Chaos.</p></article>
+    <article class="card"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="3"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18M12 12v2"/></svg></div><h3>Jobs ausschreiben</h3><p>Einsätze mit Ort, Zeit und Rolle anlegen. Mitarbeitende sehen offene Jobs sofort und sagen direkt in der App zu.</p></article>
+    <article class="card"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4M8 14h.01M12 14h.01M16 14h.01M8 17h.01M12 17h.01"/></svg></div><h3>Kalender für alle</h3><p>Jeder sieht seine Schichten im Monat oder als Liste. Ihr seht auf einen Blick, wer verplant ist.</p></article>
+    <article class="card"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Arbeitszeiten erfassen</h3><p>Unter „Meine Zeiten“ halten Mitarbeitende ihre Stunden fest – die Grundlage für saubere Abrechnung.</p></article>
+    <article class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 20h16M6 20V11M11 20V6M16 20v-8M21 20V9"/></svg></div><h3>Jahreskonto</h3><p>Stunden und Einsätze übers ganze Jahr im Blick – hilfreich, wenn Minijob-Grenzen oder Werkstudenten-Stunden eine Rolle spielen.</p></article>
+    <article class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></div><h3>Neues und Benachrichtigungen</h3><p>Neue Jobs, Änderungen und Infos der Agentur landen direkt als Benachrichtigung auf dem Handy.</p></article>
+  </div>
+</div></section>
+
+<style>
+.dark{background:#111;color:#f2f2f2}
+.dark .head p{color:#a3a5aa}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:s}
+.step{border:1px solid #2c2c2e;border-radius:28px;padding:28px;background:#1a1a1c}
+.num{width:44px;height:44px;border-radius:50%;background:#f2f2f2;color:#111;display:grid;place-items:center;font-family:Jost,sans-serif;font-size:20px;margin-bottom:22px}
+.step:last-child .num{background:var(--acc);color:#fff}
+.step h3{font-size:22px;margin-bottom:8px}.step p{color:#a3a5aa;font-size:15.5px}
+@media(max-width:800px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band dark" id="ablauf"><div class="wrap">
+  <div class="head"><h2>In drei Schritten startklar.</h2><p>Ihr müsst nichts installieren außer der App. Wir richten eure Agentur gemeinsam mit euch ein.</p></div>
+  <div class="steps">
+    <article class="step"><div class="num">1</div><h3>Agentur anlegen</h3><p>Wir legen euer Agenturprofil an und besprechen, welche Jobs und Rollen ihr habt.</p></article>
+    <article class="step"><div class="num">2</div><h3>Team einladen</h3><p>Ihr verschickt euren Beitrittscode oder Link. Eure Leute laden die App und sind in Minuten dabei.</p></article>
+    <article class="step"><div class="num">3</div><h3>Jobs planen</h3><p>Einsätze ausschreiben, Zusagen sammeln, Zeiten erfassen – alles an einem Ort statt in fünf Tools.</p></article>
+  </div>
+</div></section>
+
+<style>
+.priv{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.priv h2{font-size:clamp(32px,4vw,46px);margin-bottom:16px}
+.priv .lead{color:var(--mute);font-size:17px}
+.list{display:grid;gap:12px}
+.row{display:flex;gap:14px;align-items:flex-start;border:1px solid var(--line);border-radius:22px;padding:18px 20px;background:var(--card)}
+.row .d{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:14px}
+.row .y{background:var(--inv);color:var(--invt)}.row .n{background:#ffe7e1;color:#c33a17}
+.row b{display:block;font-size:16px}.row span{color:var(--mute);font-size:15px}
+@media(max-width:800px){.priv{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="datenschutz"><div class="wrap priv">
+  <div>
+    <h2>Datensparsam von Anfang an.</h2>
+    <p class="lead">Jede Agentur führt ihre eigene Personalakte. Mitarbeitende entscheiden selbst, was sie aus ihrem Profil freigeben. Sensible Daten für die Lohnabrechnung bleiben dort, wo sie hingehören – bei euch, nicht in der App.</p>
+  </div>
+  <div class="list">
+    <div class="row"><span class="d y">✓</span><div><b>Gespeichert</b><span>Name, E-Mail und Geburtsdatum für die Personalakte der Agentur</span></div></div>
+    <div class="row"><span class="d y">✓</span><div><b>Selbst gesteuert</b><span>Mitarbeitende bestimmen, welche Profilangaben die Agentur sieht</span></div></div>
+    <div class="row"><span class="d n">✕</span><div><b>Nicht gespeichert</b><span>Steuer-ID, Sozialversicherungsnummer und Bankdaten</span></div></div>
+  </div>
+</div></section>
+
+<style>
+.contact{border-radius:36px;background:var(--soft);padding:clamp(32px,5vw,64px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,56px)}
+.contact h2{font-size:clamp(32px,4vw,46px);margin-bottom:14px}
+.contact .lead{color:var(--mute);font-size:17px;margin-bottom:22px}
+.mail{font-weight:600;font-size:18px;word-break:break-all}
+form{display:grid;gap:12px}
+label{font-size:14px;font-weight:600;display:grid;gap:6px}
+input,textarea,select{font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:16px;padding:13px 16px;min-height:50px;width:100%}
+textarea{min-height:110px;resize:vertical}
+input:focus,textarea:focus,select:focus{outline:3px solid var(--acc);outline-offset:1px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.ok{display:none;border-radius:16px;background:var(--card);border:1px solid var(--line);padding:14px 16px;font-size:15px}
+@media(max-width:800px){.contact{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="kontakt" style="padding-top:0"><div class="wrap contact">
+  <div>
+    <h2>Lasst uns Relayo zeigen.</h2>
+    <p class="lead">Wir suchen Agenturen für unsere Pilotphase. In einer kurzen Demo zeigen wir euch die App und richten auf Wunsch direkt eure Agentur ein.</p>
+    <p>Schreibt uns direkt:</p>
+    <p class="mail"><a href="mailto:info@relayo-team.de">info@relayo-team.de</a></p>
+  </div>
+  <form id="f" novalidate>
+    <div class="two">
+      <label>Name<input id="n" name="name" autocomplete="name" required></label>
+      <label>Agentur<input id="a" name="agentur" autocomplete="organization" required></label>
+    </div>
+    <label>E-Mail<input id="e" name="email" type="email" autocomplete="email" required></label>
+    <label>Teamgröße<select id="g" name="team"><option>bis 20 Mitarbeitende</option><option>20–100 Mitarbeitende</option><option>über 100 Mitarbeitende</option></select></label>
+    <label>Nachricht<textarea id="m" name="nachricht" placeholder="Was für Einsätze plant ihr? Was nervt euch heute am meisten?"></textarea></label>
+    <button class="btn" type="submit">Demo anfragen</button>
+    <p class="ok" id="ok" role="status"></p>
+  </form>
+</div></section>
+</main>
+
+<style>
+.foot{border-top:1px solid var(--line);padding:36px max(5vw,16px) 40px}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between;color:var(--mute);font-size:14px}
+.foot nav{display:flex;gap:22px;flex-wrap:wrap}.foot a{text-decoration:none}.foot a:hover{color:var(--ink)}
+.legal{max-width:760px;margin:0 auto;padding:0 max(5vw,16px) 56px;color:var(--mute);font-size:14.5px}
+.legal h3{font-size:22px;color:var(--ink);margin:28px 0 10px}
+.legal .blank{display:inline-block;min-width:220px;border-bottom:1px dashed var(--mute);color:var(--mute)}
+</style>
+<footer class="foot"><div class="wrap">
+  <span>© <span id="y"></span> Relayo</span>
+  <nav aria-label="Rechtliches"><a href="#impressum">Impressum</a><a href="#datenschutzerklaerung">Datenschutzerklärung</a><a href="mailto:info@relayo-team.de">info@relayo-team.de</a></nav>
+</div></footer>
+<section class="legal">
+  <h3 id="impressum">Impressum</h3>
+  <p>Angaben gemäß § 5 DDG</p>
+  <p><span class="blank">Name / Firma (z. B. Relayo GbR)</span><br><span class="blank">Vertreten durch</span><br><span class="blank">Straße und Hausnummer</span><br><span class="blank">PLZ und Ort</span></p>
+  <p style="margin-top:10px">E-Mail: info@relayo-team.de</p>
+  <h3 id="datenschutzerklaerung">Datenschutzerklärung</h3>
+  <p>Die vollständige Datenschutzerklärung wird vor dem öffentlichen Start hier veröffentlicht.</p>
+</section>
+
+<script>
+{
+  document.getElementById('y').textContent=new Date().getFullYear();
+  const f=document.getElementById('f'),ok=document.getElementById('ok');
+  f.addEventListener('submit',ev=>{
+    ev.preventDefault();
+    const v=id=>document.getElementById(id).value.trim();
+    if(!v('n')||!v('a')||!/^\S+@\S+\.\S+$/.test(v('e'))){ok.style.display='block';ok.textContent='Bitte Name, Agentur und eine gültige E-Mail angeben.';return}
+    const body=`Name: ${v('n')}\nAgentur: ${v('a')}\nE-Mail: ${v('e')}\nTeamgröße: ${v('g')}\n\n${v('m')}`;
+    const href='mailto:info@relayo-team.de?subject='+encodeURIComponent('Demo-Anfrage: '+v('a'))+'&body='+encodeURIComponent(body);
+    ok.style.display='block';
+    ok.textContent='Dein E-Mail-Programm öffnet sich mit der fertigen Anfrage. Falls nicht, schreib uns an info@relayo-team.de.';
+    location.href=href;
+  });
+}
+</script>
+</body>
+</html>
